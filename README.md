@@ -92,6 +92,13 @@ Run the UI:
 streamlit run streamlit_app.py
 ```
 
+
+## Run with Docker Compose
+
+```bash
+docker compose up --build
+```
+
 ![ServiceCircuit UI](ServiceCircuitUI.png)
 
 ## Example request
@@ -108,23 +115,11 @@ curl -X POST http://127.0.0.1:8000/marketplace/submit   -H "content-type: applic
   }'
 ```
 
-## Run with Docker Compose
-
-```bash
-docker compose up --build
-```
 
 Then open:
 
 - FastAPI: `http://127.0.0.1:8000/docs`
 - Streamlit: `http://127.0.0.1:8501`
-
-## Submission artifacts
-
-- design note: `docs/one_pager.md`
-- file audit: `docs/repo_audit.md`
-- scenario transcripts: `demo/transcripts.md`
-- test transcript: `demo/test_transcripts.md`
 
 
 ## Booking conflict prevention
