@@ -1,0 +1,2 @@
+# Optional extras for richer local/prod deployments
+chromadb>=1.0,<2.0
